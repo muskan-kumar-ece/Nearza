@@ -1,0 +1,11 @@
+Django>=4.2
+psycopg2-binary
+django-rest-framework
+django-channels
+channels-redis
+cloudinary
+razorpay
+firebase-admin
+Pillow
+django-cors-headers
+django-filter
